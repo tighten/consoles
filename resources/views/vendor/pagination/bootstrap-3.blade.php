@@ -3,7 +3,7 @@
         <ul class="flex justify-center text-sm">
             {{-- Previous Page Link --}}
             @if ($paginator->onFirstPage())
-                <li aria-label="@lang('pagination.previous')">
+                <li aria-label="{{ __('pagination.previous') }}">
                     <span class="px-4 py-3 text-gray-500 block border border-r-0 border-gray-300 rounded-l" aria-hidden="true">&larr;</span>
                 </li>
             @else
@@ -11,7 +11,7 @@
                     <a href="{{ $paginator->previousPageUrl() }}"
                        rel="prev"
                        class="px-4 py-3 block text-blue-900 border border-r-0 border-gray-300 rounded-l hover:text-white hover:bg-blue-900 focus:outline-hidden focus:shadow-outline"
-                       aria-label="@lang('pagination.previous')"
+                       aria-label="{{ __('pagination.previous') }}"
                     >
                         &larr;
                     </a>
@@ -38,7 +38,7 @@
                             <li>
                                 <a href="{{ $url }}"
                                    class="px-4 py-3 block text-blue-900 border border-r-0 border-gray-300 hover:text-white hover:bg-blue-900 focus:outline-hidden focus:shadow-outline"
-                                   aria-label="@lang('pagination.goto_page', ['page' => $page])"
+                                   aria-label="{{ __('pagination.goto_page', ['page' => $page]) }}"
                                 >
                                     {{ $page }}
                                 </a>
@@ -54,13 +54,13 @@
                     <a href="{{ $paginator->nextPageUrl() }}"
                        rel="next"
                        class="px-4 py-3 block text-blue-900 border border-gray-300 rounded-r hover:text-white hover:bg-blue-900 focus:outline-hidden focus:shadow-outline"
-                       aria-label="@lang('pagination.next')"
+                       aria-label="{{ __('pagination.next') }}"
                     >
                         &rarr;
                     </a>
                 </li>
             @else
-                <li aria-disabled="true" aria-label="@lang('pagination.next')">
+                <li aria-disabled="true" aria-label="{{ __('pagination.next') }}">
                     <span class="px-4 py-3 block text-gray-500 border border-gray-300 rounded-r" aria-hidden="true">&rarr;</span>
                 </li>
             @endif
