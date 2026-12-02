@@ -5,7 +5,7 @@
             @if ($paginator->onFirstPage())
                 <li aria-disabled="true">
                     <span class="px-4 py-3 block text-gray-500 border border-r-0 border-gray-300 rounded-l" aria-hidden="true">
-                        @lang('pagination.previous')
+                        {{ __('pagination.previous') }}
                     </span>
                 </li>
             @else
@@ -14,7 +14,7 @@
                        rel="prev"
                        class="px-4 py-3 block text-blue-900 border border-r-0 border-gray-300 rounded-l hover:text-white hover:bg-blue-900 focus:outline-hidden focus:shadow-outline"
                     >
-                        @lang('pagination.previous')
+                        {{ __('pagination.previous') }}
                     </a>
                 </li>
             @endif
@@ -26,13 +26,13 @@
                        rel="next"
                        class="px-4 py-3 block text-blue-900 border border-gray-300 rounded-r hover:text-white hover:bg-blue-900 focus:outline-hidden focus:shadow-outline"
                     >
-                        @lang('pagination.next')
+                        {{ __('pagination.next') }}
                     </a>
                 </li>
             @else
                 <li aria-disabled="true">
                     <span class="px-4 py-3 block text-gray-500 border border-gray-300 rounded-r">
-                        @lang('pagination.next')
+                        {{ __('pagination.next') }}
                     </span>
                 </li>
             @endif
