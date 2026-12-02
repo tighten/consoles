@@ -2,11 +2,13 @@
 
 namespace App\Models;
 
+use Illuminate\Database\Eloquent\Attributes\RouteKey;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Sushi\Sushi;
 
+#[RouteKey('route')]
 class Console extends Model
 {
     use HasFactory;
@@ -134,14 +136,6 @@ class Console extends Model
             'route' => 'slack',
         ],
     ];
-
-    /**
-     * Get the route key for the model.
-     */
-    public function getRouteKeyName(): string
-    {
-        return 'route';
-    }
 
     public function provider(): BelongsTo
     {
